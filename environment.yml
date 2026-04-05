@@ -1,0 +1,22 @@
+name: motor_temperature_estimation
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - scikit-learn
+  - joblib
+  - matplotlib
+  - pandas
+  - streamlit=1.55.0
+  - tqdm
+  - seaborn
+  - jupyter
+  - plotly=6.6.0
+
+  - pip:
+      - scipy
+      - protobuf==3.20.3
+      - altair==4.2.2
